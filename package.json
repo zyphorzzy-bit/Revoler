@@ -1,8 +1,8 @@
 
 {
   "name": "zyphor-anti-invite",
-  "version": "2.1.0",
-  "description": "Sistema Anti-Invite ZYPhor",
+  "version": "3.0.0",
+  "description": "Sistema anti-convite para Discord",
   "main": "index.js",
   "scripts": {
     "start": "node index.js"
