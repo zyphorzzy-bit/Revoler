@@ -1,1 +1,16 @@
 
+{
+  "name": "zyphor-anti-invite",
+  "version": "2.1.0",
+  "description": "Sistema Anti-Invite ZYPhor",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "discord.js": "14.19.3"
+  }
+}
